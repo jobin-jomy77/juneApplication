@@ -3,6 +3,8 @@ import 'package:juneapp/DataScreen.dart';
 import 'package:juneapp/FirstScreen.dart';
 import 'package:juneapp/OfflineScreen.dart';
 import 'package:juneapp/SearchScreen.dart';
+import 'package:juneapp/startScreen.dart';
+
 
 class homeScreen extends StatefulWidget {
   const homeScreen({super.key});
@@ -19,6 +21,7 @@ class _homeScreenState extends State<homeScreen> {
     SearchScreen(),
     DataScreen(),
     Offlinescreen(),
+    startScreen(),
   ];
 
   @override
@@ -60,6 +63,10 @@ class _homeScreenState extends State<homeScreen> {
           BottomNavigationBarItem(
             icon: Icon(Icons.portable_wifi_off_outlined),
             label: "Offline",
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.person),
+            label: "Start",
           )
         ],
       ),

@@ -2049,18 +2049,7 @@ List<Map<dynamic,dynamic>> restaurents= [
               ),),
           ),
 
-          Padding(
-            padding: const EdgeInsets.all(100),
-            child: TextField(
-              decoration: InputDecoration(
-                filled: true,
-                fillColor: Colors.grey[200],
-                suffixIcon: Icon(Icons.search),
-                hintText: "Search",
-                border: OutlineInputBorder(borderRadius: BorderRadius.circular(20))),
-            
-              ),
-            ),
+          
             Flexible(
               child: SizedBox(
                 height: 150,

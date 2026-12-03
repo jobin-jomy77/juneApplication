@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:juneapp/homeScreen.dart';
 import 'package:juneapp/startScreen.dart';
 
 void main() {
@@ -9,9 +8,11 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: homeScreen());
+    return const MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: startScreen(),
+    );
   }
 }
